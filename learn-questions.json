@@ -1,0 +1,25 @@
+[
+  {
+    "question": "HTML'de bir elemente class vermek için hangi attribute kullanılır?",
+    "options": ["id", "class", "name", "style"],
+    "answer": 1,
+    "explanation": "HTML'de class attribute, bir veya birden fazla elementi aynı anda stillendirmek veya seçmek için kullanılır."
+  },
+  {
+    "question": "CSS'te bir elementi yatayda ortalamak için en sık kullanılan yöntem hangisidir?",
+    "options": [
+      "float: center",
+      "align: center",
+      "margin: 0 auto",
+      "position: middle"
+    ],
+    "answer": 2,
+    "explanation": "Block elementler için margin: 0 auto; yatay ortalama yapar."
+  },
+  {
+    "question": "JavaScript'te bir değişken tanımlamak için hangisi kullanılmaz?",
+    "options": ["var", "let", "const", "define"],
+    "answer": 3,
+    "explanation": "JavaScript'te 'define' anahtar kelimesi ile değişken tanımlanmaz."
+  }
+]

@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <title>Sınav Modu</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container" id="examContainer">
+    <div class="header">
+        <div id="difficulty" class="difficulty"></div>
+        <div id="timer"></div>
+    </div>
+
+    <div id="qText" class="question"></div>
+    <div id="options"></div>
+
+    <div class="buttons">
+        <button onclick="prev()">⬅ Geri</button>
+        <button id="nextBtn" onclick="next()">İleri ➡</button>
+        <button id="finishBtn" onclick="openFinishConfirm()" style="display:none">
+            Sınavı Bitir
+        </button>
+    </div>
+
+    <div id="questionBar" class="question-bar"></div>
+</div>
+
+<!-- RESULT -->
+<div class="container" id="resultContainer" style="display:none">
+    <div class="score-box" id="scoreBox"></div>
+    <div id="resultList"></div>
+    <button onclick="location.href='index.html'">Ana Menü</button>
+    <button onclick="goWrongLearn()" style="margin-bottom:20px">
+    ❌ Yanlışlardan Tekrar Öğren
+    </button>
+</div>
+
+<script src="script-exam.js"></script>
+
+<div id="finishConfirmModal" class="modal-overlay" style="display:none">
+    <div class="confirm-modal">
+        <h3>⚠️ Sınavı Bitir</h3>
+        <p id="finishConfirmText"></p>
+
+        <div class="modal-buttons">
+            <button class="modal-cancel" onclick="closeFinishConfirm()">Vazgeç</button>
+            <button class="modal-confirm" onclick="confirmFinishExam()">Sınavı Bitir</button>
+        </div>
+    </div>
+</div>
+
+
+<!-- SORU ÖNİZLEME MODALI -->
+<div id="questionPreviewModal" class="modal-overlay" style="display:none">
+    <div class="confirm-modal modal-large">
+        <h3 id="previewQuestion"></h3>
+
+        <div id="previewOptions"></div>
+        <div id="previewExplanation" class="explanation" style="display:none"></div>
+
+        <div class="modal-buttons" style="margin-top:25px">
+            <button class="modal-cancel" onclick="closeQuestionPreview()">Kapat</button>
+        </div>
+    </div>
+</div>
+</body>
+</html>

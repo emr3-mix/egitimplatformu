@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <title>Mod Seçimi</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="modeSelectContainer">
+    <h2>📚 Eğitim Platformu</h2>
+    <p>Lütfen bir mod seç</p>
+
+    <div class="mode-buttons">
+        <button onclick="goExam()">📝 Sınav Modu</button>
+        <button onclick="goLearn()">🧠 Öğrenme Modu</button>
+    </div>
+</div>
+
+<script>
+    function goExam() {
+        window.location.href = "sinav.html";
+    }
+    function goLearn() {
+        window.location.href = "ogrenme.html";
+    }
+</script>
+
+</body>
+</html>

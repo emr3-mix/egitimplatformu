@@ -1,0 +1,558 @@
+{
+  "examDuration": 1800,
+  "questions": [
+    {
+      "id": 1,
+      "difficulty": "easy",
+      "question": "HTML'de sayfa başlığı hangi etiketle tanımlanır?",
+      "options": ["<head>", "<title>", "<meta>", "<header>"],
+      "answer": 1
+    },
+  {
+    "id": 2,
+    "difficulty": "easy",
+    "question": "Bir HTML dosyasının uzantısı hangisidir?",
+    "options": [".js", ".css", ".html", ".json"],
+    "answer": 2
+  },
+  {
+    "id": 3,
+    "difficulty": "easy",
+    "question": "CSS dosyası HTML'e nasıl bağlanır?",
+    "options": [
+      "<style src='style.css'>",
+      "<css link='style.css'>",
+      "<link rel='stylesheet' href='style.css'>",
+      "<script src='style.css'>"
+    ],
+    "answer": 2
+  },
+  {
+    "id": 4,
+    "difficulty": "easy",
+    "question": "HTML'de satır atlamak için hangi etiket kullanılır?",
+    "options": ["<br>", "<p>", "<hr>", "<line>"],
+    "answer": 0
+  },
+  {
+    "id": 5,
+    "difficulty": "easy",
+    "question": "CSS'de yazı rengini değiştiren özellik hangisidir?",
+    "options": ["font-style", "background", "color", "text-align"],
+    "answer": 2
+  },
+  {
+    "id": 6,
+    "difficulty": "easy",
+    "question": "JavaScript hangi etiket içinde yazılır?",
+    "options": ["<script>", "<js>", "<javascript>", "<code>"],
+    "answer": 0
+  },
+  {
+    "id": 7,
+    "difficulty": "easy",
+    "question": "HTML'de yorum satırı nasıl yazılır?",
+    "options": [
+      "// yorum",
+      "/* yorum */",
+      "<!-- yorum -->",
+      "# yorum"
+    ],
+    "answer": 2
+  },
+  {
+    "id": 8,
+    "difficulty": "easy",
+    "question": "CSS'de class seçici nasıl yazılır?",
+    "options": ["#menu", ".menu", "menu()", "@menu"],
+    "answer": 1
+  },
+
+  {
+    "id": 9,
+    "difficulty": "medium",
+    "question": "CSS Flexbox'ta ana ekseni belirleyen özellik hangisidir?",
+    "options": [
+      "align-items",
+      "justify-content",
+      "flex-direction",
+      "flex-wrap"
+    ],
+    "answer": 2
+  },
+  {
+    "id": 10,
+    "difficulty": "medium",
+    "question": "position: absolute olan bir element neye göre konumlanır?",
+    "options": [
+      "body",
+      "viewport",
+      "en yakın position verilmiş parent",
+      "html"
+    ],
+    "answer": 2
+  },
+  {
+    "id": 11,
+    "difficulty": "medium",
+    "question": "JavaScript'te const ile tanımlanan değişken için hangisi doğrudur?",
+    "options": [
+      "Değeri değiştirilebilir",
+      "Scope dışına çıkar",
+      "Yeniden atanamaz",
+      "Global olur"
+    ],
+    "answer": 2
+  },
+  {
+    "id": 12,
+    "difficulty": "medium",
+    "question": "querySelector ne döndürür?",
+    "options": [
+      "Birden fazla element",
+      "NodeList",
+      "İlk eşleşen element",
+      "Array"
+    ],
+    "answer": 2
+  },
+  {
+    "id": 13,
+    "difficulty": "medium",
+    "question": "addEventListener ne işe yarar?",
+    "options": [
+      "Element siler",
+      "Event ekler",
+      "CSS uygular",
+      "HTML üretir"
+    ],
+    "answer": 1
+  },
+  {
+    "id": 14,
+    "difficulty": "medium",
+    "question": "JSON açılımı nedir?",
+    "options": [
+      "Java Source Object Notation",
+      "JavaScript Object Notation",
+      "Java Standard Output Network",
+      "JavaScript Ordered Name"
+    ],
+    "answer": 1
+  },
+
+  {
+    "id": 15,
+    "difficulty": "hard",
+    "question": "JavaScript'te closure nedir?",
+    "options": [
+      "Fonksiyonun kendini çağırması",
+      "Fonksiyonun dış scope'a erişebilmesi",
+      "Async fonksiyon",
+      "Promise zinciri"
+    ],
+    "answer": 1
+  },
+  {
+    "id": 16,
+    "difficulty": "hard",
+    "question": "Hoisting hangi değişkenlerde geçerlidir?",
+    "options": [
+      "let",
+      "const",
+      "var",
+      "class"
+    ],
+    "answer": 2
+  },
+  {
+    "id": 17,
+    "difficulty": "hard",
+    "question": "Event Delegation'ın temel amacı nedir?",
+    "options": [
+      "Performans artırmak",
+      "Event silmek",
+      "CSS yönetmek",
+      "DOM'u kilitlemek"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 18,
+    "difficulty": "hard",
+    "question": "Promise zincirinde hata yakalamak için hangisi kullanılır?",
+    "options": [
+      "then()",
+      "resolve()",
+      "catch()",
+      "await()"
+    ],
+    "answer": 2
+  },
+  {
+    "id": 19,
+    "difficulty": "hard",
+    "question": "Async/Await neyin üzerine kuruludur?",
+    "options": [
+      "Callback",
+      "Promise",
+      "Event Loop",
+      "Thread"
+    ],
+    "answer": 1
+  },
+  {
+    "id": 20,
+    "difficulty": "hard",
+    "question": "Virtual DOM hangi kütüphane ile bilinir?",
+    "options": [
+      "Vue",
+      "Angular",
+      "React",
+      "jQuery"
+    ],
+    "answer": 2
+  },
+  {
+    "id": 21,
+    "difficulty": "easy",
+    "question": "HTML'de sırasız liste hangi etiketle oluşturulur?",
+    "options": ["<ol>", "<ul>", "<li>", "<list>"],
+    "answer": 1
+  },
+  {
+    "id": 22,
+    "difficulty": "easy",
+    "question": "Bir link vermek için hangi HTML etiketi kullanılır?",
+    "options": ["<link>", "<a>", "<href>", "<url>"],
+    "answer": 1
+  },
+  {
+    "id": 23,
+    "difficulty": "easy",
+    "question": "CSS'de arka plan rengi hangi özellik ile değiştirilir?",
+    "options": ["color", "background-color", "bgcolor", "background-style"],
+    "answer": 1
+  },
+  {
+    "id": 24,
+    "difficulty": "easy",
+    "question": "JavaScript'te çıktı almak için hangisi kullanılır?",
+    "options": ["print()", "echo()", "console.log()", "write()"],
+    "answer": 2
+  },
+  {
+    "id": 25,
+    "difficulty": "easy",
+    "question": "HTML'de bir görsel eklemek için hangi etiket kullanılır?",
+    "options": ["<image>", "<img>", "<picture>", "<src>"],
+    "answer": 1
+  },
+
+  {
+    "id": 26,
+    "difficulty": "medium",
+    "question": "CSS'de display: none; ne yapar?",
+    "options": [
+      "Gizler ama yer kaplar",
+      "Gizler ve yer kaplamaz",
+      "Saydam yapar",
+      "Arkaya atar"
+    ],
+    "answer": 1
+  },
+  {
+    "id": 27,
+    "difficulty": "medium",
+    "question": "querySelectorAll ne döndürür?",
+    "options": [
+      "Tek element",
+      "HTMLCollection",
+      "NodeList",
+      "Array"
+    ],
+    "answer": 2
+  },
+  {
+    "id": 28,
+    "difficulty": "medium",
+    "question": "CSS'de z-index hangi durumda çalışmaz?",
+    "options": [
+      "position verilmemişse",
+      "display: flex ise",
+      "opacity varsa",
+      "margin kullanılmışsa"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 29,
+    "difficulty": "medium",
+    "question": "JavaScript'te bir dizinin uzunluğu nasıl alınır?",
+    "options": [
+      "size",
+      "count",
+      "length",
+      "total"
+    ],
+    "answer": 2
+  },
+  {
+    "id": 30,
+    "difficulty": "medium",
+    "question": "map() fonksiyonu ne döndürür?",
+    "options": [
+      "Tek değer",
+      "Boolean",
+      "Yeni bir dizi",
+      "Object"
+    ],
+    "answer": 2
+  },
+
+  {
+    "id": 31,
+    "difficulty": "medium",
+    "question": "CSS'de responsive tasarım için en çok ne kullanılır?",
+    "options": [
+      "float",
+      "media query",
+      "z-index",
+      "overflow"
+    ],
+    "answer": 1
+  },
+  {
+    "id": 32,
+    "difficulty": "medium",
+    "question": "JavaScript'te setTimeout ne yapar?",
+    "options": [
+      "Sürekli çalışır",
+      "Belirli süre sonra çalışır",
+      "Anında çalışır",
+      "Sayfayı yeniler"
+    ],
+    "answer": 1
+  },
+  {
+    "id": 33,
+    "difficulty": "medium",
+    "question": "CSS'de box model hangilerinden oluşur?",
+    "options": [
+      "width, height",
+      "margin, padding",
+      "content, padding, border, margin",
+      "border, shadow"
+    ],
+    "answer": 2
+  },
+
+  {
+    "id": 34,
+    "difficulty": "hard",
+    "question": "Event bubbling nedir?",
+    "options": [
+      "Event'in child'dan parent'a yayılması",
+      "Event'in parent'tan child'a yayılması",
+      "Event'in iptal edilmesi",
+      "Event'in async çalışması"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 35,
+    "difficulty": "hard",
+    "question": "preventDefault() ne işe yarar?",
+    "options": [
+      "Event'i siler",
+      "Varsayılan davranışı engeller",
+      "Event'i geciktirir",
+      "Sayfayı yeniler"
+    ],
+    "answer": 1
+  },
+  {
+    "id": 36,
+    "difficulty": "hard",
+    "question": "JavaScript'te this neyi ifade eder?",
+    "options": [
+      "Global window",
+      "Fonksiyonun kendisi",
+      "Bulunduğu context",
+      "Parent element"
+    ],
+    "answer": 2
+  },
+  {
+    "id": 37,
+    "difficulty": "hard",
+    "question": "Debounce ne için kullanılır?",
+    "options": [
+      "Event'i hızlandırmak",
+      "Event'i tek sefer çalıştırmak",
+      "Event'i geciktirerek sınırlamak",
+      "Event'i iptal etmek"
+    ],
+    "answer": 2
+  },
+  {
+    "id": 38,
+    "difficulty": "hard",
+    "question": "Throttle ne yapar?",
+    "options": [
+      "Event'i tamamen durdurur",
+      "Event'i belirli aralıklarla çalıştırır",
+      "Event'i geciktirir",
+      "Event'i iptal eder"
+    ],
+    "answer": 1
+  },
+
+  {
+    "id": 39,
+    "difficulty": "hard",
+    "question": "JavaScript'te memory leak'in yaygın sebebi nedir?",
+    "options": [
+      "Doğru scope kullanımı",
+      "Event listener'ların temizlenmemesi",
+      "Async fonksiyonlar",
+      "Promise kullanımı"
+    ],
+    "answer": 1
+  },
+  {
+    "id": 40,
+    "difficulty": "hard",
+    "question": "Fetch API varsayılan olarak ne döndürür?",
+    "options": [
+      "JSON",
+      "Text",
+      "Promise",
+      "Response Object"
+    ],
+    "answer": 3
+  },
+
+  {
+    "id": 41,
+    "difficulty": "hard",
+    "question": "CORS nedir?",
+    "options": [
+      "Tarayıcı hatası",
+      "Sunucu güvenlik politikası",
+      "JavaScript kütüphanesi",
+      "HTML etiketi"
+    ],
+    "answer": 1
+  },
+  {
+    "id": 42,
+    "difficulty": "hard",
+    "question": "LocalStorage ile SessionStorage arasındaki fark nedir?",
+    "options": [
+      "Boyut farkı",
+      "Tarayıcı kapatılınca silinme durumu",
+      "Sadece isim farkı",
+      "Hız farkı"
+    ],
+    "answer": 1
+  },
+  {
+    "id": 43,
+    "difficulty": "hard",
+    "question": "Arrow function ile normal function farkı nedir?",
+    "options": [
+      "this bağlamı",
+      "Hız",
+      "Scope",
+      "Hoisting"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 44,
+    "difficulty": "hard",
+    "question": "DOMContentLoaded ne zaman tetiklenir?",
+    "options": [
+      "Tüm sayfa yüklendiğinde",
+      "HTML parse edildiğinde",
+      "CSS yüklendiğinde",
+      "JS bittiğinde"
+    ],
+    "answer": 1
+  },
+  {
+    "id": 45,
+    "difficulty": "hard",
+    "question": "Single Page Application nedir?",
+    "options": [
+      "Tek HTML dosyası",
+      "Sayfa yenilenmeden çalışan uygulama",
+      "Statik site",
+      "Sadece JS kullanımı"
+    ],
+    "answer": 1
+  },
+
+  {
+    "id": 46,
+    "difficulty": "hard",
+    "question": "Virtual DOM'un amacı nedir?",
+    "options": [
+      "Belleği artırmak",
+      "DOM işlemlerini optimize etmek",
+      "CSS hızlandırmak",
+      "HTML küçültmek"
+    ],
+    "answer": 1
+  },
+  {
+    "id": 47,
+    "difficulty": "hard",
+    "question": "HTTP status code 404 ne anlama gelir?",
+    "options": [
+      "Server Error",
+      "Unauthorized",
+      "Not Found",
+      "Forbidden"
+    ],
+    "answer": 2
+  },
+  {
+    "id": 48,
+    "difficulty": "hard",
+    "question": "Strict Mode ('use strict') ne sağlar?",
+    "options": [
+      "Daha hızlı JS",
+      "Daha esnek yazım",
+      "Daha güvenli ve hataya duyarlı kod",
+      "Async çalışma"
+    ],
+    "answer": 2
+  },
+  {
+    "id": 49,
+    "difficulty": "hard",
+    "question": "Shadow DOM ne işe yarar?",
+    "options": [
+      "CSS'i global yapmak",
+      "Stil ve DOM izolasyonu sağlamak",
+      "Performans düşürmek",
+      "HTML küçültmek"
+    ],
+    "answer": 1
+  },
+  {
+    "id": 50,
+    "difficulty": "hard",
+    "question": "Web Components hangi teknolojileri içerir?",
+    "options": [
+      "HTML Templates, Shadow DOM, Custom Elements",
+      "React, Vue, Angular",
+      "CSS Grid, Flexbox",
+      "Node.js, Express"
+    ],
+    "answer": 0
+  }
+
+]}
